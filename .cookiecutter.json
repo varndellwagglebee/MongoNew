@@ -1,0 +1,17 @@
+{
+    "cookiecutter": {
+        "assembly_name": "MongoNew",
+        "root_namespace": "mongonew",
+        "api_app_name": "MongoNew.Api",
+        "api_web_url": "https://wwww.mongonew.com/",
+        "database": "mongonew",
+        "database_name": "mongonew",
+        "github_organization": "stillpoint-software",
+        "include_audit": "False",
+        "include_oauth": "False",
+        "include_azure_key_vault": "True",
+        "include_azure_application_insights": "True",
+        "include_azure_storage": "False",
+        "template_source": "c:\\Developer\\Stillpoint\\project.cookiecutter\\"
+    }
+}

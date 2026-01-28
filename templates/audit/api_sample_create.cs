@@ -1,0 +1,19 @@
+    private async Task<SampleDefinition> InsertSampleAsync(IPipelineContext context, Sample sample)
+    {
+        using (AuditScope.Create("Sample:Create", () => sample))
+        {
+            
+            sample.Id = ObjectId.Parse(await _sampleService.CreateSampleAsync(sample));
+            
+
+            var sampleDefinition = new SampleDefinition
+            (
+                
+                sample.Id.ToString(),
+                 
+                sample.Name,
+                sample.Description
+            );
+            return sampleDefinition;
+        }
+    }

@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <PackageReference Include="Lamar" />
+    <PackageReference Include="Microsoft.CodeAnalysis.Common" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" />
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Scripting" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.IdentityModel.Logging" />
+    
+    <PackageReference Include = "MongoDB.EntityFrameworkCore" />
+    
+  </ItemGroup >
+  <ItemGroup>
+    <ProjectReference Include="..\MongoNew.Data.Abstractions\MongoNew.Data.Abstractions.csproj" />
+    <ProjectReference Include="..\MongoNew.Core\MongoNew.Core.csproj" />
+  </ItemGroup>
+</Project>

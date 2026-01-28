@@ -1,0 +1,30 @@
+﻿  <Project Sdk="Aspire.AppHost.Sdk/13.1">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsAspireHost>true</IsAspireHost>
+    <UserSecretsId>8834e6f1-1c29-4e29-bf4a-2e8c1a3b8455</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MongoNew.Api\MongoNew.Api.csproj" />
+    <ProjectReference Include="..\MongoNew.Migrations\MongoNew.Migrations.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" />
+    <PackageReference Include="Yarp.ReverseProxy" />
+    
+    <PackageReference Include="Aspire.Hosting.MongoDB" />
+    <PackageReference Include="Aspire.MongoDB.Driver.v3" />
+    
+    
+    <PackageReference Include="Aspire.Hosting.Azure.ApplicationInsights" />
+    
+    
+    <PackageReference Include="Aspire.Hosting.Azure.KeyVault" />
+    <PackageReference Include="AzureKeyVaultEmulator.Aspire.Hosting" />
+    <PackageReference Include="AzureKeyVaultEmulator.Client" />
+    
+    
+  </ItemGroup>
+</Project>

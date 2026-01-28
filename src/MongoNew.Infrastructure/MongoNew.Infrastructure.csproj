@@ -1,0 +1,45 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Asp.Versioning.Mvc" />
+    <PackageReference Include="Hyperbee.Extensions.DependencyInjection" />
+    <PackageReference Include="Hyperbee.Extensions.Lamar" />
+    <PackageReference Include="Hyperbee.Pipeline" />
+    <PackageReference Include="Lamar" />
+    <PackageReference Include="Lamar.Microsoft.DependencyInjection" />
+    <PackageReference Include="Microsoft.IdentityModel.Logging" />
+    <PackageReference Include="Serilog" />
+    <PackageReference Include="Serilog.AspNetCore" />
+    <PackageReference Include="Serilog.Enrichers.ClientInfo" />
+    <PackageReference Include="Serilog.Formatting.Compact" />
+    <PackageReference Include="Serilog.Settings.Configuration" />
+    <PackageReference Include="Serilog.Sinks.Async" />
+    <PackageReference Include="Serilog.Sinks.File" />
+    <PackageReference Include="Serilog.Sinks.OpenTelemetry" />
+    <PackageReference Include="Swashbuckle.AspNetCore.Swagger" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" />
+    
+    <PackageReference Include="Hyperbee.Migrations.Providers.MongoDB" />
+    
+    
+    
+    <PackageReference Include="AzureKeyVaultEmulator.Client" />
+    <PackageReference Include="Aspire.Azure.Security.KeyVault" />
+    <PackageReference Include="Azure.Security.KeyVault.Secrets"  />
+    
+  
+  
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MongoNew.Data.Abstractions\MongoNew.Data.Abstractions.csproj" />
+    <ProjectReference Include="..\MongoNew.ServiceDefaults\MongoNew.ServiceDefaults.csproj" />
+    <ProjectReference Include="..\MongoNew.Data.MongoDb\MongoNew.Data.MongoDb.csproj" />
+  
+  </ItemGroup>
+
+</Project>
