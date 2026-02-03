@@ -7,11 +7,11 @@
         "database": "mongonew",
         "database_name": "mongonew",
         "github_organization": "stillpoint-software",
-        "include_audit": "False",
+        "include_audit": "True",
         "include_oauth": "False",
-        "include_azure_key_vault": "True",
-        "include_azure_application_insights": "True",
+        "include_azure_key_vault": "False",
+        "include_azure_application_insights": "False",
         "include_azure_storage": "False",
-        "template_source": "c:\\Developer\\Stillpoint\\project.cookiecutter\\"
+        "template_sha": "152256db8814d5f33578da83baf0e51aab7b850d"
     }
 }
